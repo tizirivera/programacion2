@@ -1,0 +1,53 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+ </head> 
+ <body class="colorBody">
+<nav  class="navbar navbar-expand-lg bg-body-tertiary, navcolor">
+  <div style="background-color: rgb(166, 221, 164);"><img src="/assets/3dgifmaker39076.gif" alt="" height="60px" width="60px"></div>
+  <div><h4>The Character Store</h4></div>
+  <div class="container-fluid">
+    <a class="navbar-brand" routerLink='/inicio'>inicio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" routerLink='ofertas'>Ofertas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" routerLink='/contacto'>contactos</a>
+        </li>
+         <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+          </ul>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" routerLink='/producto'>Productos</a> 
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " routerLink='/favoritos'>Favoritos</a>
+        </li>
+      </ul>
+
+      <!--un formulario para poner los botones-->
+      <form class="d-flex" >
+        <!--boton para registro-->
+        <button class="btn btn-outline-success" type="button" routerLink='/registro'>Registro</button>
+        <!--boton para inicio de sesion-->
+        <button class="btn btn-outline-success" type="button" routerLink='/inicioS'>inicio de sesion</button>
+        <!--boton para el carrito-->
+        <button class="btn btn-outline-success" type="button" routerLink='/carrito'>🛒</button>
+
+       </form>
+    </div>
+  </div>
+</nav>
+
+</body>
+ </html>
+

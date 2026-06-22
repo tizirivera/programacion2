@@ -1,0 +1,18 @@
+<div class="ofertitas">
+@for (x of oferta; track x.id) {
+@if (x.Ofertas) {
+  <div class="card" style="width: 18rem;">
+  <img src="{{x.imagen}}" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">{{x.nombre}}</h5>
+    <p class="card-text">{{x.descripcion}}</p>
+     <p class="card-text">{{x.categoria}}</p>
+      <p class="card-text">{{x.precio}}</p>
+       <p class="card-text">{{x.stock}}</p>
+       <p class="card-text">en oferta</p>
+    <a href="#" class="btn btn-primary">Comprar 🛒</a>
+  </div>
+</div>
+}
+}
+</div>

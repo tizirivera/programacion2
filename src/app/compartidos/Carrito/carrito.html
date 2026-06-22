@@ -1,0 +1,27 @@
+<table>
+  <Thead>
+    <tr>
+     <th scope="col">👑</th>
+    <th scope="col">ID producto: </th>
+    <th scope="col">Nombre: </th>
+    <th scope="col">Descripcion: </th>
+    <th scope="col">Cantidad: </th>
+    <th scope="col">Precio: </th>
+    <th scope="col">Eliminar: </th>
+  </tr>
+  </Thead>
+  <tbody class="table-group-divider">
+    @for (p of productosCarrito; track $index) {
+      <tr>
+        <td><img src="{{p.imagen}}" height="60px" width="60px" alt="..."></td>
+        <th scope="row">{{p.id}}</th>
+        <td>{{p.nombre}}</td>
+        <td>{{p.descripcion}}</td>
+        <td><button type="button" (click)="aumentar(p.id)">⬆️</button>{{p.cantidad}} <button type="button" (click)="disminuir(p.id)">⬇️</button>
+        <td>{{p.precio*p.cantidad}}</td>
+        <td><button type="button"  (click)="eliminar(p.id)"></button></td>
+      </tr>
+    }
+
+  </tbody>
+</table>

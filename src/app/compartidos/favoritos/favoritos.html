@@ -1,0 +1,26 @@
+<table>
+  <Thead>
+    <tr>
+      <th scope="col">👑</th>
+    <th scope="col">Nombre: </th>
+    <th scope="col">Descripcion: </th>
+    <th scope="col">agregar: </th>
+    <th scope="col">Eliminar: </th>
+  </tr>
+  </Thead>
+  <tbody class="table-group-divider">
+    @for (p of productosFavoritos; track $index) {
+      <tr>
+         <td><img src="{{p.imagen}}" height="60px" width="60px" alt="..."></td>
+        <td>{{p.nombre}}</td>
+        <td>{{p.descripcion}}</td>
+        <td><button type="button" (click)="agregarCarrito(p)"> 🛒 </button></td>
+        <td><button type="button"  (click)="eliminar(p.id)">❌</button></td>
+      </tr>
+    }
+
+  </tbody>
+</table>
+
+
+<!--(click)="agregarCarrito(p.id)"-->

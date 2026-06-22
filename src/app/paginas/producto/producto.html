@@ -1,0 +1,21 @@
+<div class="cartitas">
+@for (x of productos; track x.id) {
+@if (x.disponibilidad) {
+  <div class="card" style="width: 18rem; display: flex;">
+<p style="text-align: center;">👑</p>
+  <img src="{{x.imagen}}" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">{{x.nombre}}</h5>
+    <p class="card-text">{{x.descripcion}}</p>
+     <p class="card-text">{{x.categoria}}</p>
+      <p class="card-text">{{x.precio}}</p>
+       <p class="card-text">{{x.stock}}</p>
+    <!--<a href="#" class="btn btn-primary">Comprar 🛒</a>-->
+    <button type="button" class="btn btn-primary" (click)="agregarCarrito(x,x.id)">agregar al 🛒</button>
+    <button type="button" (click)="agregarFavoritos(x,x.id)" >❤️</button>
+   
+  </div>
+</div>
+}
+}
+</div>
